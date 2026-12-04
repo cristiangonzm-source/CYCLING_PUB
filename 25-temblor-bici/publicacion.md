@@ -49,3 +49,5 @@ isAiGenerated: true · portada 1.500 ms
 ## Horas
 Viernes 4/12/2026 (Europe/Madrid), cada red a su hora y separadas, según `getBestTimeToPostByNetwork` de hoy (TikTok y YouTube: pico 17-18 h; Instagram: 21-22 h):
 YouTube 18:20 · TikTok 18:50 · Instagram 21:00.
+
+IDs Metricool (marca 7550641): YouTube 454438221 · TikTok 454441154 · Instagram 454441616. Recordatorios: comprobar a las 21:40; lecturas el 5/12, 7/12 y 11/12 a las 21:30.
