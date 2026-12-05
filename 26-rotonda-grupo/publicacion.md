@@ -8,7 +8,7 @@ Fuentes: Reglamento General de Circulación (BOE) arts. 64.2.c, 57.1.c y 85.4; D
 - **Portada en el s 5,3** (antes 1,5 s): el coche que «espera», el grupo y «hasta el último»; se entiende el tema sin sonido.
 - **Título = la pregunta del gancho** con la palabra de búsqueda delante («Rotonda en bici en grupo»), en vez de «4 cosas que…».
 - **Primer comentario con la fuente (BOE)**: es un tema de norma; la cita corta discusiones y da confianza para compartirlo.
-- **Lunes**: el día con más actividad de la semana en las tres redes según Metricool (YouTube 16 h: 9.351 frente a 5.648 el domingo), y deja al 25 dos días limpios.
+- **Domingo, dos días después del 25** (decisión del usuario: publicar bastante seguido). Se mide si la cercanía resta a alguno de los dos.
 - **Instagram a las 20:30**: en este canal, los reels publicados entre las 20:20 y las 21:46 son los de más alcance (02, 04, 05, 17, 18) y los de las 19:00 los más bajos (01, 15).
 
 ## YouTube Short
@@ -54,7 +54,7 @@ isAiGenerated: true · portada 5.300 ms
 **Primer comentario:** 📘 Reglamento General de Circulación, art. 64.2.c (BOE): prioridad del grupo cuando el primero «haya entrado en una glorieta». Antes de entrar, cedéis (art. 57.1.c).
 
 ## Horas
-Lunes 7/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork` del 5/12 (lunes: TikTok pico 10 h y 18 h casi iguales → la más temprana; YouTube pico 15-16 h; Instagram 19-21 h → 20:30 por los datos propios):
+Domingo 6/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork` del 5/12 (domingo: TikTok pico 10 h; YouTube pico 16 h; Instagram 20-21 h → 20:30 por los datos propios):
 TikTok 10:10 · YouTube 15:40 · Instagram 20:30.
 
-IDs Metricool (marca 7550641): TikTok 455653372 · YouTube 455653869 · Instagram 455653905. Seguimiento: comprobar el 7/12 a las 21:15; lecturas el 8/12, 10/12 y 14/12 a las 21:30.
+IDs Metricool (marca 7550641): TikTok 455656903 · YouTube 455656968 · Instagram 455657063. Seguimiento: comprobar el 6/12 a las 21:15; lecturas el 7/12, 9/12 y 13/12 a las 21:30.
