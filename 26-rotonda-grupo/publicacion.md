@@ -56,3 +56,5 @@ isAiGenerated: true · portada 5.300 ms
 ## Horas
 Lunes 7/12/2026 (Europe/Madrid), según `getBestTimeToPostByNetwork` del 5/12 (lunes: TikTok pico 10 h y 18 h casi iguales → la más temprana; YouTube pico 15-16 h; Instagram 19-21 h → 20:30 por los datos propios):
 TikTok 10:10 · YouTube 15:40 · Instagram 20:30.
+
+IDs Metricool (marca 7550641): TikTok 455653372 · YouTube 455653869 · Instagram 455653905. Seguimiento: comprobar el 7/12 a las 21:15; lecturas el 8/12, 10/12 y 14/12 a las 21:30.
